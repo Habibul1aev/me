@@ -208,4 +208,6 @@ if (contacts.length) {
   contacts.forEach(item => { const a = document.createElement("a"); a.href = item.href; a.textContent = item.label; a.target = "_blank"; a.rel = "noopener"; wrap.appendChild(a); });
 }
 setLanguage("ru");
-lucide.createIcons();
+if (window.lucide) {
+    lucide.createIcons();
+}
