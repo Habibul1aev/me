@@ -705,6 +705,14 @@ button {
     color: #74420a
 }
 
+.project-icon {
+        width: 14px;
+        height: 14px;
+        color: #999;
+        stroke-width: 1.5;
+        flex-shrink: 0;
+    }
+
 .approach-head {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -1222,5 +1230,32 @@ footer {
     *::after {
         scroll-behavior: auto !important;
         transition: none !important
+    }
+}
+
+@media (max-width: 680px) {
+    .process-list {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 0 !important;
+    }
+
+    .process-list > div {
+        display: grid !important;
+        grid-template-columns: 35px 1fr 20px !important;
+        align-items: center !important;
+        gap: 10px !important;
+        min-height: 70px;
+    }
+
+    .process-list p {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        color: inherit;
+    }
+
+    .process-list b {
+        display: block !important;
     }
 }
