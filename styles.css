@@ -706,12 +706,20 @@ button {
 }
 
 .project-icon {
-        width: 14px;
-        height: 14px;
-        color: #999;
-        stroke-width: 1.5;
-        flex-shrink: 0;
-    }
+    width: 14px;
+    height: 14px;
+    color: #999;
+    stroke-width: 1.5;
+    flex-shrink: 0;
+}
+
+.note-symbol {
+    width: 32px;
+    height: 32px;
+    color: #f28a00;
+    stroke-width: 1.7;
+    flex-shrink: 0;
+}
 
 .approach-head {
     display: grid;
