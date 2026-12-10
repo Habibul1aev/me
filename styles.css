@@ -1113,6 +1113,16 @@ footer {
         color: #ddd;
     }
 
+    .about-note svg.note-symbola {
+        display: block;
+        width: 32px !important;
+        height: 32px !important;
+        stroke: #f28a00 !important;
+        color: #f28a00 !important;
+        stroke-width: 1.7 !important;
+        flex-shrink: 0;
+    }
+
     .note-symbola {
         width: 32px !important;
         height: 32px !important;
@@ -1272,6 +1282,16 @@ footer {
     .process-list b {
         display: block;
         color: #171716;
+    }
+
+    .process-list p[data-i18n] {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        color: #171716 !important;
+        font-size: 14px !important;
+        position: relative !important;
+        z-index: 10 !important;
     }
 }
 

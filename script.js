@@ -210,4 +210,15 @@ if (contacts.length) {
 setLanguage("ru");
 if (window.lucide) {
     lucide.createIcons();
+    document.querySelectorAll(".process-list p").forEach(el => {
+    console.log({
+            text: el.textContent,
+            display: getComputedStyle(el).display,
+            visibility: getComputedStyle(el).visibility,
+            opacity: getComputedStyle(el).opacity,
+            color: getComputedStyle(el).color,
+            width: el.getBoundingClientRect().width,
+            height: el.getBoundingClientRect().height
+        });
+    });
 }
