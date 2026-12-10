@@ -410,10 +410,19 @@ button {
     line-height: 1.5;
     color: #ddd
 }
+.step-icon {
+    width: 16px;
+    height: 16px;
+    color: #000;
+    stroke-width: 1.5;
+}
 
 .note-symbol {
-    font-size: 36px;
-    color: #f28a00
+    width: 16px;
+    height: 16px;
+    color: #999;
+    stroke-width: 1.5;
+    flex-shrink: 0;
 }
 
 .about-stat {
@@ -1074,8 +1083,28 @@ footer {
     }
 
     .about-note {
-        right: 2%;
-        top: 10%
+        right: 0;
+        top: 5%;
+        z-index: 5;
+        gap: 6px;
+        font-size: 10px;
+    }
+
+    .note-symbol {
+        width: 32px;
+        height: 32px;
+        color: #f28a00;
+        stroke-width: 1.5;
+        flex-shrink: 0;
+    }
+
+    .about-photo-frame {
+        width: 85%;
+    }
+
+    .about-photo-frame img {
+        object-fit: cover;
+        object-position: center top;
     }
 
     .about-stat {
