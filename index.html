@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3ece8">
+  <meta name="description" content="Фирдавс Хабибуллаев — Python Backend Developer & DevOps Engineer.">
+  <title>Фирдавс Хабибуллаев — Backend Developer & DevOps Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Firdavs — home"><span class="brand-mark">F</span><span>FIRDAVS<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home" data-i18n="navHome">Главная</a>
+      <a href="#about" data-i18n="navAbout">Обо мне</a>
+      <a href="#skills" data-i18n="navSkills">Навыки</a>
+      <a href="#experience" data-i18n="navExperience">Опыт</a>
+      <a href="#projects" data-i18n="navProjects">Проекты</a>
+      <a href="#contact" data-i18n="navContact">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <div class="language-switch" aria-label="Language">
+        <button class="lang-btn active" data-lang="ru">RU</button><span>/</span><button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a class="button button-dark button-small cv-link" href="cv-ru.pdf" download data-i18n="download">Скачать CV</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-kicker"><span class="orange-dot"></span><span data-i18n="heroKicker">PYTHON BACKEND DEVELOPER · DEVOPS ENGINEER</span></div>
+      <div class="hero-title-wrap">
+        <h1><span data-i18n="heroLine1">BUILDING</span><br><span class="outline-word" data-i18n="heroLine2">BACKEND</span><br><span data-i18n="heroLine3">THAT WORKS.</span></h1>
+        <div class="hero-photo-wrap"><div class="hero-photo-halo"></div><img class="hero-photo" src="assets/photo_2026-12-09_17-01-59_63889.jpg" alt="Фирдавс Хабибуллаев"></div>
+      </div>
+      <div class="hero-bottom">
+        <p class="hero-summary" data-i18n="heroSummary">Разрабатываю backend-приложения, проектирую API и обеспечиваю надёжную работу приложений в production-среде.</p>
+        <div class="hero-meta"><strong>02<span>+</span></strong><span data-i18n="years">года коммерческого опыта</span></div>
+        <a class="scroll-cue" href="#about"><span class="scroll-icon">↓</span><span data-i18n="scroll">ЛИСТАЙТЕ ВНИЗ</span></a>
+      </div>
+      <div class="hero-stamp" aria-hidden="true">PYTHON · API · INFRASTRUCTURE · PYTHON · API ·</div>
+    </section>
+
+    <section class="about-section dark-section" id="about">
+      <div class="section-index light-index">01 / <span data-i18n="aboutLabel">ОБО МНЕ</span></div>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p class="eyebrow" data-i18n="hello">ПРИВЕТ, Я ФИРДАВС</p>
+          <h2 data-i18n="aboutTitle">Код, инфраструктура<br>и надёжные решения.</h2>
+          <p data-i18n="aboutP1">Я Python Backend Developer и DevOps Engineer. Занимаюсь разработкой серверной части веб-приложений, созданием REST API, проектированием логики приложений и управлением серверной инфраструктурой.</p>
+          <p data-i18n="aboutP2">Мой основной стек — Python, Django, Django REST Framework и FastAPI. Работаю с PostgreSQL, Redis и Celery, создаю API и реализую серверную бизнес-логику.</p>
+          <p data-i18n="aboutP3">Помимо разработки, администрирую Linux-серверы, контейнеризирую приложения с Docker, работаю с Kubernetes, настраиваю Nginx, DNS, SSL и CI/CD.</p>
+          <p class="about-goal"><span data-i18n="goalLabel">МОЯ ЦЕЛЬ</span><span data-i18n="goalText"> — создавать надёжные, масштабируемые и эффективные backend-системы и развиваться в DevOps и инфраструктурной инженерии.</span></p>
+        </div>
+        <div class="about-visual">
+          <div class="about-photo-frame"><img src="assets/photo_2026-12-09_17-01-59_63885.jpg" alt="Фирдавс Хабибуллаев"></div>
+          <div class="about-note"><span class="note-symbol">✳</span><span data-i18n="aboutNote">От разработки<br>до production.</span></div>
+          <div class="about-stat"><strong>2<span>+</span></strong><small data-i18n="experienceYears">года опыта</small></div>
+        </div>
+      </div>
+      <div class="tech-line"><span>PYTHON</span><i></i><span>DJANGO</span><i></i><span>FASTAPI</span><i></i><span>DOCKER</span><i></i><span>LINUX</span></div>
+    </section>
+
+    <section class="skills-section section-pad" id="skills">
+      <div class="section-index">02 / <span data-i18n="skillsLabel">НАВЫКИ</span></div>
+      <div class="section-heading-row"><h2 data-i18n="skillsTitle">Инструменты<br><span>моей работы.</span></h2><p data-i18n="skillsIntro">Технологии, с которыми я работаю при разработке backend-сервисов и поддержке production-инфраструктуры.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-number">01</span><h3 data-i18n="backend">Backend development</h3><p>Python · Django · Django REST Framework · FastAPI · REST API · Django ORM · Authentication & Authorization · API Integration · Celery · Background Tasks</p></article>
+        <article class="skill-card"><span class="skill-number">02</span><h3 data-i18n="databases">Databases & caching</h3><p>PostgreSQL · SQLite3 · Redis · SQL · Database Design · Query Optimization</p></article>
+        <article class="skill-card"><span class="skill-number">03</span><h3 data-i18n="devops">DevOps & infrastructure</h3><p>Linux · Docker · Docker Compose · Kubernetes · GitLab CI/CD · CI/CD Pipelines · Nginx · Gunicorn · Uvicorn · Systemd · PM2 · Bash · SSH</p></article>
+        <article class="skill-card"><span class="skill-number">04</span><h3 data-i18n="networking">Networking & deployment</h3><p>DNS · Domain Management · Hosting Administration · SSL/TLS · Reverse Proxy · Production Deployment · Server Monitoring</p></article>
+        <article class="skill-card"><span class="skill-number">05</span><h3 data-i18n="frontend">Frontend development</h3><p>HTML5 · CSS3 · JavaScript · Tailwind CSS · Bootstrap</p></article>
+        <article class="skill-card"><span class="skill-number">06</span><h3 data-i18n="tools">Development tools</h3><p>Git · GitHub · GitLab · Postman · Swagger / OpenAPI · VS Code · PyCharm</p></article>
+      </div>
+    </section>
+
+    <section class="experience-section dark-section" id="experience">
+      <div class="section-index light-index">03 / <span data-i18n="experienceLabel">ОПЫТ РАБОТЫ</span></div>
+      <div class="experience-layout">
+        <div><p class="eyebrow" data-i18n="career">ПРОФЕССИОНАЛЬНЫЙ ПУТЬ</p><h2>ProLab<br><span>Agency.</span></h2><p class="experience-role" data-i18n="role">Python Backend Developer / DevOps Engineer</p><div class="experience-duration"><strong>02+</strong><span data-i18n="commercial">года коммерческого опыта</span></div></div>
+        <div class="experience-details">
+          <p data-i18n="experienceIntro">Разработка backend-приложений, поддержка существующих систем и управление серверной инфраструктурой.</p>
+          <div class="detail-block"><h3 data-i18n="backendWork">Backend development</h3><ul>
+            <li data-i18n="exp1">Разработка приложений на Python, Django и FastAPI.</li><li data-i18n="exp2">Создание и поддержка REST API на Django REST Framework.</li><li data-i18n="exp3">Разработка серверной бизнес-логики и работа с PostgreSQL.</li><li data-i18n="exp4">Использование Redis и Celery для кеширования и фоновых задач.</li><li data-i18n="exp5">Интеграция backend-сервисов с внешними API.</li>
+          </ul></div>
+          <div class="detail-block"><h3 data-i18n="devopsWork">DevOps & infrastructure</h3><ul>
+            <li data-i18n="exp6">Администрирование Linux-серверов.</li><li data-i18n="exp7">Развёртывание приложений с Docker и Docker Compose.</li><li data-i18n="exp8">Работа с Kubernetes и контейнерной инфраструктурой.</li><li data-i18n="exp9">Настройка Nginx, reverse proxy, доменов, DNS и SSL.</li><li data-i18n="exp10">Поддержка CI/CD, мониторинг и диагностика production-среды.</li>
+          </ul></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section section-pad" id="projects">
+      <div class="section-index">04 / <span data-i18n="projectsLabel">ИЗБРАННЫЕ ПРОЕКТЫ</span></div>
+      <div class="section-heading-row"><h2 data-i18n="projectsTitle">Проекты,<br><span>которые говорят.</span></h2><p data-i18n="projectsIntro">Коммерческие продукты в сфере электронной торговли и онлайн-сервисов.</p></div>
+      <div class="project-list">
+        <article class="project-card"><div class="project-top"><span>01 / E-COMMERCE</span><a href="https://eagleshop.kg/" target="_blank" rel="noopener" aria-label="Open EagleShop">↗</a></div><div class="project-content"><div><h3>EagleShop</h3><p data-i18n="eagleDesc">Коммерческая платформа цифровых товаров и игровых пополнений.</p></div><div><p class="project-caption" data-i18n="focus">ОСНОВНЫЕ НАПРАВЛЕНИЯ</p><p data-i18n="eagleFocus">Онлайн-каталог цифровых товаров · Оформление заказов · Коммерческая логика</p><a class="text-link" href="https://eagleshop.kg/" target="_blank" rel="noopener">eagleshop.kg ↗</a></div></div></article>
+        <article class="project-card"><div class="project-top"><span>02 / E-COMMERCE</span><a href="https://ameen.kg/ru" target="_blank" rel="noopener" aria-label="Open Ameen Store">↗</a></div><div class="project-content"><div><h3>Ameen Store</h3><p data-i18n="ameenDesc">Интернет-магазин бытовой техники и электроники.</p></div><div><p class="project-caption" data-i18n="focus">ОСНОВНЫЕ НАПРАВЛЕНИЯ</p><p data-i18n="ameenFocus">Каталог и категории товаров · Товарные данные · Онлайн-покупки</p><a class="text-link" href="https://ameen.kg/ru" target="_blank" rel="noopener">ameen.kg ↗</a></div></div></article>
+        <article class="project-card"><div class="project-top"><span>03 / E-COMMERCE</span><a href="https://pils.uz/ru" target="_blank" rel="noopener" aria-label="Open Pils">↗</a></div><div class="project-content"><div><h3>Pils</h3><p data-i18n="pilsDesc">Интернет-магазин косметики и товаров личной гигиены.</p></div><div><p class="project-caption" data-i18n="focus">ОСНОВНЫЕ НАПРАВЛЕНИЯ</p><p data-i18n="pilsFocus">Каталог продукции · Категории · Пользовательская часть магазина</p><a class="text-link" href="https://pils.uz/ru" target="_blank" rel="noopener">pils.uz ↗</a></div></div></article>
+      </div>
+      <p class="project-disclaimer" data-i18n="projectDisclaimer">Моя роль и конкретный технический вклад в каждый проект могут быть раскрыты отдельно.</p>
+    </section>
+
+    <section class="approach-section orange-section">
+      <div class="section-index">05 / <span data-i18n="approachLabel">ПОДХОД</span></div>
+      <div class="approach-head"><p class="eyebrow" data-i18n="approachEyebrow">ОТ ИДЕИ ДО PRODUCTION</p><h2 data-i18n="approachTitle">Разработка<br>как единый процесс.</h2><p data-i18n="approachIntro">Важно не только реализовать функциональность, но и обеспечить стабильную работу приложения после публикации.</p></div>
+      <div class="process-list">
+        <div><span>01</span><p data-i18n="step1">Анализ задачи и проектирование backend-архитектуры</p><b>↗</b></div>
+        <div><span>02</span><p data-i18n="step2">Разработка API и серверной бизнес-логики</p><b>↗</b></div>
+        <div><span>03</span><p data-i18n="step3">Организация хранения и обработки данных</p><b>↗</b></div>
+        <div><span>04</span><p data-i18n="step4">Контейнеризация приложения</p><b>↗</b></div>
+        <div><span>05</span><p data-i18n="step5">Настройка серверной инфраструктуры и сетевого взаимодействия</p><b>↗</b></div>
+        <div><span>06</span><p data-i18n="step6">Развёртывание и поддержка production-среды</p><b>↗</b></div>
+      </div>
+    </section>
+
+    <section class="education-section section-pad">
+      <div class="section-index">06 / <span data-i18n="educationLabel">ОБРАЗОВАНИЕ И ЯЗЫКИ</span></div>
+      <div class="education-grid">
+        <div><p class="eyebrow" data-i18n="education">ОБРАЗОВАНИЕ</p><h2 data-i18n="university">Ошский технологический<br>университет (ОшТУ)</h2><p data-i18n="student">Студент бакалавриата</p></div>
+        <div><p class="eyebrow" data-i18n="languages">ЯЗЫКИ</p><div class="language-row"><strong data-i18n="russian">Русский</strong><span data-i18n="fluent">Свободное владение</span></div><div class="language-row"><strong data-i18n="english">Английский</strong><span data-i18n="intermediate">Intermediate (B1–B2)</span></div></div>
+      </div>
+    </section>
+
+    <section class="contact-section dark-section" id="contact">
+      <div class="section-index light-index">07 / <span data-i18n="contactLabel">КОНТАКТЫ</span></div>
+      <p class="eyebrow" data-i18n="contactEyebrow">ЕСТЬ ИНТЕРЕСНЫЙ ПРОЕКТ?</p>
+      <h2 data-i18n="contactTitle">Давайте создавать<br><span>хорошие продукты.</span></h2>
+      <p class="contact-intro" data-i18n="contactIntro">Открыт к новым профессиональным возможностям, интересным проектам и сотрудничеству. Буду рад обсудить возможности работы в вашей команде.</p>
+      <div class="contact-bottom"><div class="contact-links" id="contactLinks"><span class="contact-placeholder" data-i18n="contactPlaceholder">Контактные ссылки можно добавить в файле script.js</span></div><a class="back-top" href="#home"><span data-i18n="backTop">НАВЕРХ</span> ↑</a></div>
+      <footer><span>© <span id="year"></span> FIRDAVS HABIBULLAEV</span><span data-i18n="footer">PYTHON BACKEND DEVELOPER · DEVOPS ENGINEER</span></footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
