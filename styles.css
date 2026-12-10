@@ -713,10 +713,11 @@ button {
     flex-shrink: 0;
 }
 
-.note-symbol {
-    width: 32px;
-    height: 32px;
-    color: #f28a00;
+.note-symbola {
+    width: 32px !important;
+    height: 32px !important;
+    color: #f28a00 !important;
+    stroke: #f28a00 !important;
     stroke-width: 1.7;
     flex-shrink: 0;
 }
@@ -1099,11 +1100,25 @@ footer {
     }
 
     .about-note {
+        position: absolute;
         right: 0;
         top: 5%;
         z-index: 5;
-        gap: 6px;
-        font-size: 10px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        max-width: 160px;
+        font-size: 11px;
+        line-height: 1.5;
+        color: #ddd;
+    }
+
+    .note-symbola {
+        width: 32px !important;
+        height: 32px !important;
+        color: #f28a00 !important;
+        stroke: #f28a00 !important;
+        flex-shrink: 0;
     }
 
     .note-symbol {
@@ -1229,6 +1244,35 @@ footer {
         font-size: 8px;
         gap: 10px
     }
+
+    .process-list {
+        display: flex;
+        flex-direction: column;
+        margin-top: 32px;
+    }
+
+    .process-list > div {
+        display: grid;
+        grid-template-columns: 35px minmax(0, 1fr) 20px;
+        align-items: center;
+        gap: 10px;
+        min-height: 70px;
+    }
+
+    .process-list p {
+        display: block;
+        visibility: visible;
+        opacity: 1;
+        font-size: 13px;
+        line-height: 1.5;
+        color: #171716;
+        margin: 0;
+    }
+
+    .process-list b {
+        display: block;
+        color: #171716;
+    }
 }
 
 @media(prefers-reduced-motion:reduce) {
@@ -1241,29 +1285,3 @@ footer {
     }
 }
 
-@media (max-width: 680px) {
-    .process-list {
-        display: flex !important;
-        flex-direction: column !important;
-        gap: 0 !important;
-    }
-
-    .process-list > div {
-        display: grid !important;
-        grid-template-columns: 35px 1fr 20px !important;
-        align-items: center !important;
-        gap: 10px !important;
-        min-height: 70px;
-    }
-
-    .process-list p {
-        display: block !important;
-        visibility: visible !important;
-        opacity: 1 !important;
-        color: inherit;
-    }
-
-    .process-list b {
-        display: block !important;
-    }
-}
